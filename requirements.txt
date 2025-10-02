@@ -1,0 +1,4 @@
+streamlit==1.24.0
+yt-dlp==2023.7.6
+instaloader==4.10.0
+Pillow==9.5.0
